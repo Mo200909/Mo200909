@@ -12,6 +12,11 @@ Penn State freshman, B.S. Cybersecurity Analytics and Operations (2026–2030). 
 - **[Office Malware Forensics Lab](https://github.com/Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis) (2026):** static analysis of 2 suspicious Office files in an isolated REMnux VM; one matched CVE-2017-11882, the other was inconclusive.
 - **[Active Directory Home Lab](https://github.com/Mo200909/Active-Directory-Home-Lab) (2026):** Windows Server 2022 domain with GPO lockout policy; validated SMB authentication and signing with NetExec.
 
+### Progression
+- **2025, Python basics:** first scripts ([Caesar Cipher](https://github.com/Mo200909/Caeser_Cipher), [Password Generator](https://github.com/Mo200909/Password-Generator))
+- **Summer 2026, homelabs:** Windows domain, web and malware analysis labs ([Active Directory Home Lab](https://github.com/Mo200909/Active-Directory-Home-Lab), [Office Malware Forensics Lab](https://github.com/Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis))
+- **Fall 2026, detection and triage:** log analysis and alert-triage evaluation ([Failed-Login Log Analyzer](https://github.com/Mo200909/Failed-login-log-analyzer), [AI SOC Alert Triage System](https://github.com/Mo200909/AI-SOC-Alert-Triage-System))
+
 ### Certifications
 - IT Specialist: Cybersecurity, Network Security, Networking (Certiport)
 - CS50: Introduction to Programming with Python (Harvard/edX)
